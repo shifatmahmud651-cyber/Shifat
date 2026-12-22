@@ -1,0 +1,6 @@
+{
+  "name": "Bill Collect",
+  "description": "WiFi ও ISP ব্যবসার গ্রাহকদের মাসিক বিল সংগ্রহ, অফিস জমা, খরচ, রিপোর্ট, পরিবর্তনের ইতিহাস এবং স্বয়ংক্রিয় নোটিফিকেশন ম্যানেজমেন্ট অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

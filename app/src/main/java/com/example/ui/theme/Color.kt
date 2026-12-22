@@ -1,0 +1,66 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Brand Emerald Teal (matches Bill Collect adaptive icon #0B6957)
+val EmeraldPrimary = Color(0xFF0B6957)
+val EmeraldOnPrimary = Color(0xFFFFFFFF)
+val EmeraldPrimaryContainer = Color(0xFFD2F4E6)
+val EmeraldOnPrimaryContainer = Color(0xFF05382E)
+val EmeraldLightPrimary = Color(0xFF6CDDBB)
+val EmeraldLightOnPrimary = Color(0xFF00382C)
+val EmeraldLightContainer = Color(0xFF005141)
+val EmeraldLightOnContainer = Color(0xFFA8F2D7)
+
+// Secondary Slate Indigo (office deposits, reports, authority)
+val SlateSecondary = Color(0xFF1F4B7A)
+val SlateOnSecondary = Color(0xFFFFFFFF)
+val SlateSecondaryContainer = Color(0xFFDCEAFF)
+val SlateOnSecondaryContainer = Color(0xFF0D2B4C)
+val SlateLightSecondary = Color(0xFFA7C8F5)
+val SlateLightOnSecondary = Color(0xFF0A2E52)
+val SlateLightContainer = Color(0xFF173F68)
+val SlateLightOnContainer = Color(0xFFDCEAFF)
+
+// Tertiary Warm Amber (due today, reminders, pending)
+val AmberTertiary = Color(0xFFB45309)
+val AmberOnTertiary = Color(0xFFFFFFFF)
+val AmberTertiaryContainer = Color(0xFFFEF0C7)
+val AmberOnTertiaryContainer = Color(0xFF5A2903)
+val AmberLightTertiary = Color(0xFFFCD34D)
+val AmberLightOnTertiary = Color(0xFF422006)
+val AmberLightContainer = Color(0xFF78350F)
+val AmberLightOnContainer = Color(0xFFFEF3C7)
+
+// Semantic Danger / Overdue / Expense
+val CrimsonError = Color(0xFFB91C1C)
+val CrimsonOnError = Color(0xFFFFFFFF)
+val CrimsonErrorContainer = Color(0xFFFEE2E2)
+val CrimsonOnErrorContainer = Color(0xFF5C0B0B)
+val CrimsonLightError = Color(0xFFFCA5A5)
+val CrimsonLightOnError = Color(0xFF450A0A)
+val CrimsonLightContainer = Color(0xFF7F1D1D)
+val CrimsonLightOnContainer = Color(0xFFFEE2E2)
+
+// Neutrals (Light)
+val LightBackground = Color(0xFFF3F7F5)
+val LightSurface = Color(0xFFFFFFFF)
+val LightSurfaceVariant = Color(0xFFE6EEEB)
+val LightOnSurface = Color(0xFF111C19)
+val LightOnSurfaceVariant = Color(0xFF495A55)
+val LightOutline = Color(0xFFC9D6D1)
+val LightOutlineVariant = Color(0xFFDFE8E4)
+
+// Neutrals (Dark)
+val DarkBackground = Color(0xFF0C1412)
+val DarkSurface = Color(0xFF13201C)
+val DarkSurfaceVariant = Color(0xFF1E302A)
+val DarkOnSurface = Color(0xFFE6F0EC)
+val DarkOnSurfaceVariant = Color(0xFFA9BCB5)
+val DarkOutline = Color(0xFF334B43)
+val DarkOutlineVariant = Color(0xFF233630)
+
+// Accent gradients
+val HeroGradientStart = Color(0xFF085143)
+val HeroGradientMid = Color(0xFF0B6957)
+val HeroGradientEnd = Color(0xFF118A73)
